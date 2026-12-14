@@ -177,7 +177,7 @@ Ergebnis: Nach diesem Lösungsweg wurde der erfolgreiche Betrieb auf Vercel vom 
 
 ## 10. Test und Live-Demo
 
-Die bestätigten und offenen Ergebnisse sind in [TESTPROTOKOLL.md](TESTPROTOKOLL.md) dokumentiert.
+Die bestätigten und offenen Ergebnisse sind in [TESTPROTOKOLL.md](TESTPROTOKOLL.md) dokumentiert. Am 14.12.2026 wurde bestätigt, dass der Bildlink auch auf dem Smartphone funktioniert. Damit ist der Abruf auf einem zweiten Gerät nachgewiesen (Nutzerbestätigung); das separate Neuladen ist noch nicht bestätigt.
 
 Vorgesehene 3-Minuten-Demo: App auf Vercel öffnen, Testbild hochladen, Link auf dem Smartphone öffnen und neu laden. Anhand der Architekturkarte erklären, welche Daten zwischen Browser, Next.js und UploadThing übertragen werden und welche Aufgaben die Anbieter übernehmen.
 
@@ -190,6 +190,6 @@ Ich habe gelernt, eine Next.js-App mit einem weiteren Cloud-Dienst zu verbinden 
 - App-URL: https://sketchbox-opal.vercel.app
 - Entscheidung in drei Sätzen: Abschnitt 1.
 - Foto der Architekturkarte: separat erstellen und hochladen.
-- Testnotiz: TESTPROTOKOLL.md, Smartphone-Test noch ergänzen.
+- Testnotiz: TESTPROTOKOLL.md, erfolgreicher Smartphone-Abruf eingetragen; Neuladen noch ergänzen.
 
 Quellen: Schulauftrag 16.2 (Kapitel 3–5), [UploadThing-Dokumentation](https://docs.uploadthing.com/), [Vercel-Dokumentation](https://vercel.com/docs), eigene Terminal- und Website-Screenshots sowie bestätigte Ergebnisse aus dem Arbeitsablauf.
