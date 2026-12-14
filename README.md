@@ -95,7 +95,7 @@ Das Repository ist mit Vercel verbunden. Für Production muss `UPLOADTHING_TOKEN
 
 ## Teststand und Abgabe
 
-Der lokale Upload ist per Screenshot belegt. Vercel-Deployment und erfolgreicher Cloud-Upload wurden bestätigt. Der Bildlink wurde auf einem Smartphone erfolgreich geöffnet (Nutzerbestätigung vom 14.12.2026). Ein separates Neuladen auf dem Smartphone ist noch nicht bestätigt.
+Der lokale Upload ist per Screenshot belegt. Vercel-Deployment und erfolgreicher Cloud-Upload wurden bestätigt. Der Bildlink wurde auf einem Smartphone erfolgreich geöffnet (Nutzerbestätigung vom 14.12.2026). Auch nach dem Neuladen auf dem Smartphone blieb das Bild abrufbar (Nutzerbestätigung vom 14.12.2026). Damit ist der geforderte Test auf dem zweiten Gerät bestanden.
 
 - [Lerndokumentation](LERNDOKU.md)
 - [Testprotokoll](TESTPROTOKOLL.md)
