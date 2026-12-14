@@ -2,7 +2,7 @@
 
 **Datum:** 14.12.2026  
 **App:** https://sketchbox-opal.vercel.app  
-**Testumgebung:** Windows / PowerShell, Browser, Vercel, UploadThing; Smartphone-Test ausstehend.  
+**Testumgebung:** Windows / PowerShell, Browser, Vercel, UploadThing; Smartphone-Abruf bestätigt; Neuladen noch offen.  
 **Testdaten:** öffentliches PNG-Testbild "SketchBox_Testbild.png" ohne persönliche Daten, 1000 × 650 Pixel, unter 4 MB.
 
 ## 1. Funktionstests
@@ -16,7 +16,7 @@
 | T05 | Version 2 auf Vercel bereitstellen | Deployment erfolgreich, Upload-Oberfläche sichtbar | Status Ready, Commit 3f6f9b2 (Screenshot) | Bestanden |
 | T06 | Testbild über Vercel hochladen | Cloud-Upload funktioniert | Nach CLI-Token-Konfiguration vom Nutzer als funktionierend bestätigt; finaler Screenshot nicht vorliegend | Bestanden (Nutzerbestätigung) |
 | T07 | Bildlink kopieren | Öffentliche URL wird kopiert | Schaltfläche vorhanden, Kopiervorgang nicht separat nachgewiesen | Offen |
-| T08 | Bildlink auf Smartphone öffnen | Dasselbe Bild wird auf zweitem Gerät angezeigt | Noch nicht ausdrücklich bestätigt | Offen |
+| T08 | Bildlink auf Smartphone öffnen | Dasselbe Bild wird auf zweitem Gerät angezeigt | Bildlink funktioniert auf dem Smartphone (Nutzerbestätigung vom 14.12.2026) | Bestanden (Nutzerbestätigung) |
 | T09 | Smartphone-Seite neu laden | Gespeichertes Bild bleibt abrufbar | Noch nicht ausdrücklich bestätigt | Offen |
 | T10 | Bild über 4 MB hochladen (optional) | Datei wird abgelehnt | Limit im Code vorhanden; negativer Test nicht dokumentiert | Offen |
 
@@ -31,7 +31,7 @@
 | Missing token auf Vercel | Cloud-Umgebung erhält keinen verwendbaren Token | Vercel CLI mit bestehendem Projekt verbunden, lokalen Token als Production Secret übertragen, neu deployt | Cloud-Upload anschliessend als funktionierend bestätigt |
 | npm E401 bei Vercel CLI | npx nutzte wieder die konfigurierte Registry | Registry für aktuelle PowerShell-Sitzung gesetzt | CLI-Lösungsweg anschliessend erfolgreich laut Nutzer |
 
-## 3. Abschliessender Smartphone-Test (offen)
+## 3. Abschliessender Smartphone-Test (Abruf bestanden, Neuladen offen)
 
 1. https://sketchbox-opal.vercel.app am Computer öffnen.
 2. Testbild hochladen und öffentliche Bild-URL kopieren.
@@ -41,10 +41,10 @@
 
 **Erwartung:** Das bei UploadThing gespeicherte Bild lässt sich unabhängig vom Computer und vom lokalen Next.js-Server auf dem Smartphone öffnen und erneut laden.
 
-**Tatsächliches Ergebnis:** Noch offen – nach dem Test ergänzen.
+**Tatsächliches Ergebnis:** Der Bildlink funktioniert auf dem Smartphone (bestätigt am 14.12.2026). Ob das Bild nach einem erneuten Laden weiterhin angezeigt wird, wurde noch nicht separat bestätigt.
 
-**Status:** ☐ Bestanden / ☐ Fehlgeschlagen
+**Status:** Abruf auf zweitem Gerät bestanden; Neuladen offen.
 
 ## 4. Fazit
 
-Die App wurde auf Vercel bereitgestellt. Der lokale Upload ist durch einen Screenshot nachgewiesen; der erfolgreiche Cloud-Upload wurde nach der Token-Fehlerbehebung bestätigt. Der zweite Gerätetest bleibt offen, bis er tatsächlich durchgeführt und bestätigt wurde. Erst danach ist das Testprotokoll für die vollständige Abgabe abgeschlossen.
+Die App wurde auf Vercel bereitgestellt. Der lokale Upload ist durch einen Screenshot nachgewiesen; der erfolgreiche Cloud-Upload wurde nach der Token-Fehlerbehebung bestätigt. Der erfolgreiche Abruf des Bildlinks auf dem zweiten Gerät wurde bestätigt. Das separate Neuladen auf dem Smartphone bleibt als letzter geforderter Funktionstest offen.
